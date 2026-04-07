@@ -3,6 +3,7 @@
 
 // Une petite liste de tâches en dur pour commencer
 $taches = ["Installer Git", "Créer le dépôt", "Réussir le TP"];
+$taches = ["Installer Git", "Créer le dépôt", "Réussir le TP", "Faire la Pull Request"];
 
 echo "<h1>Ma Liste de Tâches</h1>";
 echo "<ul>";
