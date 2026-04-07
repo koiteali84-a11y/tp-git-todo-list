@@ -1,4 +1,6 @@
+<style> body { font-family: sans-serif; background: #f4f4f4; } </style>
 <?php
+
 // Une petite liste de tâches en dur pour commencer
 $taches = ["Installer Git", "Créer le dépôt", "Réussir le TP"];
 
