@@ -1,0 +1,13 @@
+<?php
+// Une petite liste de tâches en dur pour commencer
+$taches = ["Installer Git", "Créer le dépôt", "Réussir le TP"];
+
+echo "<h1>Ma Liste de Tâches</h1>";
+echo "<ul>";
+
+foreach ($taches as $tache) {
+    echo "<li>" . htmlspecialchars($tache) . "</li>";
+}
+
+echo "</ul>";
+?>
